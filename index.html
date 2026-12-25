@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="cobre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Puerta Moraya, restaurante de cocina peruana</title>
+<meta name="description" content="Página de prueba. Puerta Moraya es un restaurante ficticio de cocina peruana a leña: carta con precios, horario, ubicación y contacto.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#a5532c">
+<link rel="icon" href="assets/img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="saltar" href="#carta">Ir a la carta</a>
+
+<header class="cabecera" id="cabecera">
+  <div class="cabecera-dentro">
+    <a class="marca" href="#inicio">Puerta Moraya</a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-icono" aria-hidden="true"></span>Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#carta">Carta</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#horario">Horario</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="menu-contacto" href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada" id="inicio" aria-label="Presentación">
+    <div class="fondo" data-tema="cobre" aria-hidden="true"></div>
+    <div class="portada-dentro">
+      <h1><span class="linea"><span>Cocina</span></span> <span class="linea"><span>peruana</span></span> <span class="linea linea-3"><span>hecha a leña</span></span></h1>
+      <div class="fichas">
+        <div class="ficha activa" data-id="lomo"><p class="ficha-nombre">Lomo a fuego alto <span class="precio">S/&nbsp;52</span></p><p>Res salteada con cebolla y tomate, papas doradas y arroz.</p></div>
+        <div class="ficha" data-id="mazamorra"><p class="ficha-nombre">Mazamorra de medianoche <span class="precio">S/&nbsp;16</span></p><p>Crema espesa de maíz morado con canela, galletas y un crocante.</p></div>
+        <div class="ficha" data-id="chupe"><p class="ficha-nombre">Chupe de camarones <span class="precio">S/&nbsp;46</span></p><p>Sopa espesa de camarones con leche y verduras. Llena como un plato de fondo.</p></div>
+        <div class="ficha" data-id="quinua"><p class="ficha-nombre">Quinua del huerto <span class="precio">S/&nbsp;24</span></p><p>Quinua tibia con pimiento rojo, cebollita verde y hierbas.</p></div>
+        <div class="ficha" data-id="locro"><p class="ficha-nombre">Locro de zapallo <span class="precio">S/&nbsp;32</span></p><p>Guiso de zapallo con papa, hierbas y queso fresco. Con arroz.</p></div>
+        <div class="ficha" data-id="aji"><p class="ficha-nombre">Ají de Justa <span class="precio">S/&nbsp;38</span></p><p>Gallina deshilachada en crema de ají amarillo. Con arroz, aceituna y huevo.</p></div>
+      </div>
+      <div class="portada-pie">
+        <div class="botones">
+          <a class="boton boton-lleno" href="#carta">Ver la carta</a>
+          <a class="boton boton-linea" href="#ubicacion">Cómo llegar</a>
+        </div>
+        <p class="estado"><span data-estado>Todos los días, de 7:00 a 22:00</span></p>
+      </div>
+      <div class="escena">
+        <div class="mesa" role="group" aria-label="Elige un plato">
+          <button class="fuente" type="button" data-id="lomo" data-tema="cobre" data-lugar="0" data-giro="1" style="--i:0;--k:1" aria-label="Lomo a fuego alto" aria-current="true"><span class="mano"><img src="assets/img/portada/lomo.webp" fetchpriority="high" width="1040" height="1040" alt="Lomo salteado con cebolla, tomate, papas y arroz" draggable="false"></span></button>
+          <button class="fuente" type="button" data-id="mazamorra" data-tema="aguamarina" data-lugar="1" data-giro="0" style="--i:1;--k:0.99" aria-label="Mazamorra de medianoche"><span class="mano"><img src="assets/img/portada/mazamorra-m.webp" data-grande="assets/img/portada/mazamorra.webp" width="1040" height="1040" alt="" draggable="false"></span></button>
+          <button class="fuente" type="button" data-id="chupe" data-tema="petroleo" data-lugar="2" data-giro="0" style="--i:2;--k:0.83" aria-label="Chupe de camarones"><span class="mano"><img src="assets/img/portada/chupe-m.webp" data-grande="assets/img/portada/chupe.webp" width="1040" height="1040" alt="" draggable="false"></span></button>
+          <button class="fuente" type="button" data-id="quinua" data-tema="durazno" data-lugar="3" data-giro="0" style="--i:3;--k:0.86" aria-label="Quinua del huerto"><span class="mano"><img src="assets/img/portada/quinua-m.webp" data-grande="assets/img/portada/quinua.webp" width="1040" height="1040" alt="" draggable="false"></span></button>
+          <button class="fuente" type="button" data-id="locro" data-tema="laguna" data-lugar="4" data-giro="1" style="--i:4;--k:1" aria-label="Locro de zapallo"><span class="mano"><img src="assets/img/portada/locro-m.webp" data-grande="assets/img/portada/locro.webp" width="1040" height="1040" alt="" draggable="false"></span></button>
+          <button class="fuente" type="button" data-id="aji" data-tema="oxido" data-lugar="5" data-giro="1" style="--i:5;--k:0.82" aria-label="Ají de Justa"><span class="mano"><img src="assets/img/portada/aji-m.webp" data-grande="assets/img/portada/aji.webp" width="1040" height="1040" alt="" draggable="false"></span></button>
+        </div>
+        <button class="pausa" type="button" hidden><span aria-hidden="true"></span><span class="oculto">Pausar el cambio de platos</span></button>
+      </div>
+      <p class="oculto" role="status" data-mesa-estado></p>
+    </div>
+  </section>
+
+  <section class="carta" id="carta" data-seccion data-tono="aguamarina">
+    <div class="ancho carta-cabeza">
+      <div>
+        <h2>La carta</h2>
+        <p>Precios en soles, con impuestos incluidos.</p>
+      </div>
+      <div class="filtros" role="group" aria-label="Filtrar la carta">
+        <button type="button" data-filtro="todo" aria-pressed="true">Todo</button>
+        <button type="button" data-filtro="carne" aria-pressed="false">Sin carne</button>
+        <button type="button" data-filtro="pica" aria-pressed="false">No pica</button>
+      </div>
+      <p class="oculto" role="status" data-filtro-estado></p>
+    </div>
+    <nav class="pestanas" aria-label="Partes de la carta">
+      <a href="#entradas" aria-current="true">Entradas</a>
+      <a href="#fondos">Fondos</a>
+      <a href="#postres">Postres</a>
+    </nav>
+    <section class="grupo grupo-entradas" id="entradas" data-tono="aguamarina" aria-labelledby="t-entradas">
+      <div class="ancho">
+        <h3 id="t-entradas">Entradas y sopas</h3>
+        <ul class="platos">
+          <li class="plato" id="p-causa" data-id="causa" data-tema="aguamarina" data-carne="si" data-pica="no" data-mas="La papa se prensa a mano y se sirve fría." data-con="chicha">
+            <div class="plato-foto"><img src="assets/img/platos/causa.webp" width="880" height="658" alt="Causa en forma de torre con palta encima, en un plato blanco" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Causa de la casa</button></h4><p class="precio">S/&nbsp;28</p>
+              <p class="plato-desc">Papa amarilla prensada con limón, rellena de pollo y palta. Con aceituna, mayonesa y huevo de codorniz.</p>
+              <p class="plato-nota">No pica</p>
+            </div>
+          </li>
+          <li class="plato" id="p-quinua" data-id="quinua" data-tema="durazno" data-carne="no" data-pica="no" data-mas="La quinua se lava y se cocina cada mañana." data-con="trucha">
+            <div class="plato-foto"><img src="assets/img/platos/quinua.webp" width="880" height="696" alt="Quinua con pimiento y hierbas en un plato hondo, con cuchara de madera" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Quinua del huerto</button></h4><p class="precio">S/&nbsp;24</p>
+              <p class="plato-desc">Quinua tibia con pimiento rojo, cebollita verde y hierbas.</p>
+              <p class="plato-nota">No pica. Sin carne</p>
+            </div>
+          </li>
+          <li class="plato" id="p-sopa" data-id="sopa" data-tema="laguna" data-carne="no" data-pica="no" data-mas="El caldo hierve despacio desde temprano." data-con="causa">
+            <div class="plato-foto"><img src="assets/img/platos/sopa.webp" width="880" height="660" alt="Sopa de quinua con verduras en un plato de barro" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Sopa de la mañana</button></h4><p class="precio">S/&nbsp;18</p>
+              <p class="plato-desc">Quinua en caldo de verduras, con zapallo y hierbas. Sale desde el desayuno.</p>
+              <p class="plato-nota">No pica. Sin carne</p>
+            </div>
+          </li>
+          <li class="plato" id="p-chupe" data-id="chupe" data-tema="petroleo" data-carne="si" data-pica="si" data-mas="Llega a la mesa muy caliente." data-con="arroz">
+            <div class="plato-foto"><img src="assets/img/platos/chupe.webp" width="880" height="660" alt="Sopa anaranjada de camarones en una fuente blanca" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Chupe de camarones</button></h4><p class="precio">S/&nbsp;46</p>
+              <p class="plato-desc">Sopa espesa de camarones con leche y verduras. Llena como un plato de fondo.</p>
+              <p class="plato-nota">Pica poco</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="grupo grupo-fondos" id="fondos" data-tono="petroleo" aria-labelledby="t-fondos">
+      <div class="ancho">
+        <h3 id="t-fondos">Platos de fondo</h3>
+        <ul class="platos">
+          <li class="plato" id="p-trucha" data-id="trucha" data-tema="petroleo" data-carne="si" data-pica="no" data-mas="Viene con espinas: come despacio." data-con="quinua">
+            <div class="plato-foto"><img src="assets/img/platos/trucha.webp" width="1500" height="1013" alt="Trucha frita entera sobre choclo y ensalada de cebolla" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Trucha abierta</button></h4><p class="precio">S/&nbsp;48</p>
+              <p class="plato-desc">Entera, abierta y frita hasta que cruje. Con choclo, cebolla, tomate, hierbas y limón.</p>
+              <p class="plato-nota">No pica</p>
+            </div>
+          </li>
+          <li class="plato" id="p-rocoto" data-id="rocoto" data-tema="cobre" data-carne="si" data-pica="si" data-mas="Lo hervimos tres veces para bajarle el picor, y aun así pica." data-con="chicha">
+            <div class="plato-foto"><img src="assets/img/platos/rocoto.webp" width="1400" height="934" alt="Rocoto relleno y gratinado en una fuente de horno" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Rocoto al horno</button></h4><p class="precio">S/&nbsp;44</p>
+              <p class="plato-desc">Relleno de carne y gratinado con queso y papa. El rocoto es un ají redondo y pica en serio.</p>
+              <p class="plato-nota">Pica mucho</p>
+            </div>
+          </li>
+          <li class="plato" id="p-lomo" data-id="lomo" data-tema="cobre" data-carne="si" data-pica="no" data-mas="Se saltea en pocos minutos, con el fuego al máximo." data-con="mazamorra">
+            <div class="plato-foto"><img src="assets/img/platos/lomo.webp" width="880" height="656" alt="Lomo salteado con cebolla, tomate, papas y arroz" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Lomo a fuego alto</button></h4><p class="precio">S/&nbsp;52</p>
+              <p class="plato-desc">Res salteada con cebolla y tomate, papas doradas y arroz.</p>
+              <p class="plato-nota">No pica</p>
+            </div>
+          </li>
+          <li class="plato" id="p-aji" data-id="aji" data-tema="oxido" data-carne="si" data-pica="si" data-mas="Es la receta que Justa aprendió en su casa." data-con="chicha">
+            <div class="plato-foto"><img src="assets/img/platos/aji.webp" width="880" height="660" alt="Gallina en crema amarilla con arroz" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Ají de Justa</button></h4><p class="precio">S/&nbsp;38</p>
+              <p class="plato-desc">Gallina deshilachada en crema de ají amarillo. Con arroz, aceituna y huevo.</p>
+              <p class="plato-nota">Pica poco</p>
+            </div>
+          </li>
+          <li class="plato" id="p-tomate" data-id="tomate" data-tema="laguna" data-carne="si" data-pica="no" data-mas="La tapa es el propio tomate." data-con="quinua">
+            <div class="plato-foto"><img src="assets/img/platos/tomate.webp" width="880" height="647" alt="Tomate grande relleno de carne y queso, con su propia tapa" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Tomate con sombrero</button></h4><p class="precio">S/&nbsp;36</p>
+              <p class="plato-desc">Relleno de carne y queso, como el rocoto, pero sin picar.</p>
+              <p class="plato-nota">No pica</p>
+            </div>
+          </li>
+          <li class="plato" id="p-locro" data-id="locro" data-tema="laguna" data-carne="no" data-pica="no" data-mas="Se cocina a leña hasta que el zapallo se deshace." data-con="sopa">
+            <div class="plato-foto"><img src="assets/img/platos/locro.webp" width="880" height="659" alt="Guiso amarillo de zapallo con queso fresco y arroz" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Locro de zapallo</button></h4><p class="precio">S/&nbsp;32</p>
+              <p class="plato-desc">Guiso de zapallo con papa, hierbas y queso fresco. Con arroz.</p>
+              <p class="plato-nota">No pica. Sin carne</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="grupo grupo-postres" id="postres" data-tono="cobre" aria-labelledby="t-postres">
+      <div class="ancho">
+        <h3 id="t-postres">Postres y bebidas</h3>
+        <ul class="platos">
+          <li class="plato" id="p-mazamorra" data-id="mazamorra" data-tema="aguamarina" data-carne="no" data-pica="no" data-mas="Se espesa con harina de camote." data-con="arroz">
+            <div class="plato-foto"><img src="assets/img/platos/mazamorra.webp" width="1000" height="748" alt="Crema oscura de maíz morado en una taza blanca, con canela y galletas" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Mazamorra de medianoche</button></h4><p class="precio">S/&nbsp;16</p>
+              <p class="plato-desc">Crema espesa de maíz morado con canela, galletas y un crocante.</p>
+              <p class="plato-nota">No pica. Sin carne</p>
+            </div>
+          </li>
+          <li class="plato" id="p-arroz" data-id="arroz" data-tema="oxido" data-carne="no" data-pica="no" data-mas="Llega sin mezclar. Mezclarlo es cosa tuya." data-con="mazamorra">
+            <div class="plato-foto"><img src="assets/img/platos/arroz.webp" width="1000" height="750" alt="Tazón con arroz con leche en una mitad y arroz oscuro en la otra" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Mitad y mitad</button></h4><p class="precio">S/&nbsp;16</p>
+              <p class="plato-desc">Arroz con leche y arroz zambito, que lleva chancaca, un azúcar de caña sin refinar.</p>
+              <p class="plato-nota">No pica. Sin carne</p>
+            </div>
+          </li>
+          <li class="plato" id="p-chicha" data-id="chicha" data-tema="durazno" data-carne="no" data-pica="no" data-mas="Se prepara cada mañana." data-con="rocoto">
+            <div class="plato-foto"><img src="assets/img/platos/chicha.webp" width="1000" height="758" alt="Vaso con asa lleno de chicha morada y una rodaja de limón" loading="lazy" decoding="async"></div>
+            <div class="plato-texto">
+              <h4><button type="button" class="plato-abre" aria-haspopup="dialog">Chicha morada</button></h4><p class="precio">S/&nbsp;10</p>
+              <p class="plato-desc">Maíz morado hervido con piña, manzana, canela y clavo. Fría, con limón y sin alcohol.</p>
+              <p class="plato-nota">No pica. Sin carne</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </section>
+
+  <section class="dia" id="menu-del-dia" aria-labelledby="t-dia">
+    <div class="ancho dia-dentro">
+      <div class="dia-texto">
+        <h2 id="t-dia">Arma tu menú del día por <span class="precio">S/&nbsp;30</span></h2>
+        <p>Elige una entrada y un plato de fondo. El vaso de chicha va incluido. De 12:00 a 15:00, hasta que se acabe.</p>
+        <p class="cuenta" role="status" data-cuenta></p>
+      </div>
+      <form class="opciones">
+        <fieldset>
+          <legend>Entrada</legend>
+          <div class="fila">
+            <label class="opcion"><input type="radio" name="entrada" value="causa" data-nombre="Causa de la casa" data-precio="28" checked><img src="assets/img/platos/causa.webp" width="880" height="658" alt="" loading="lazy" decoding="async"><span>Causa de la casa</span></label>
+            <label class="opcion"><input type="radio" name="entrada" value="quinua" data-nombre="Quinua del huerto" data-precio="24"><img src="assets/img/platos/quinua.webp" width="880" height="696" alt="" loading="lazy" decoding="async"><span>Quinua del huerto</span></label>
+            <label class="opcion"><input type="radio" name="entrada" value="sopa" data-nombre="Sopa de la mañana" data-precio="18"><img src="assets/img/platos/sopa.webp" width="880" height="660" alt="" loading="lazy" decoding="async"><span>Sopa de la mañana</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Plato de fondo</legend>
+          <div class="fila">
+            <label class="opcion"><input type="radio" name="fondo" value="aji" data-nombre="Ají de Justa" data-precio="38" checked><img src="assets/img/platos/aji.webp" width="880" height="660" alt="" loading="lazy" decoding="async"><span>Ají de Justa</span></label>
+            <label class="opcion"><input type="radio" name="fondo" value="tomate" data-nombre="Tomate con sombrero" data-precio="36"><img src="assets/img/platos/tomate.webp" width="880" height="647" alt="" loading="lazy" decoding="async"><span>Tomate con sombrero</span></label>
+            <label class="opcion"><input type="radio" name="fondo" value="locro" data-nombre="Locro de zapallo" data-precio="32"><img src="assets/img/platos/locro.webp" width="880" height="659" alt="" loading="lazy" decoding="async"><span>Locro de zapallo</span></label>
+          </div>
+        </fieldset>
+      </form>
+      <div class="extras">
+        <h3>También hay</h3>
+        <dl>
+          <div><dt>Brocheta de carne a la brasa</dt><dd>S/&nbsp;14</dd></div>
+          <div><dt>Moraya con queso fresco</dt><dd>S/&nbsp;22</dd></div>
+          <div><dt>Pan serrano con queso y café</dt><dd>S/&nbsp;18</dd></div>
+          <div><dt>Limonada con hierbabuena, jarra</dt><dd>S/&nbsp;20</dd></div>
+          <div><dt>Café pasado</dt><dd>S/&nbsp;10</dd></div>
+          <div><dt>Mate de muña</dt><dd>S/&nbsp;8</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="nosotros" id="nosotros" data-seccion>
+    <figure class="foto-ancha"><img src="assets/img/fotos/parrilla.webp" width="1700" height="1133" alt="Unas manos con guantes acomodan brochetas de carne sobre una parrilla" loading="lazy" decoding="async"></figure>
+    <div class="ancho nosotros-dentro">
+      <div class="nosotros-texto">
+        <h2>Justa cocina y Rómulo atiende</h2>
+        <p>Justa Palomino aprendió a cocinar en Huamanga, en el fogón de su casa. En 2014 abrió este restaurante con su hermano Rómulo, que recibe a la gente y lleva las mesas.</p>
+        <p>Lo que pide tiempo va a leña: el locro, la gallina y el pan. Lo demás se hace cuando lo pides.</p>
+      </div>
+      <img class="nosotros-foto" src="assets/img/fotos/pan.webp" width="1100" height="952" alt="Unas manos amasan pan sobre una tabla con harina" loading="lazy" decoding="async">
+      <div class="nombre">
+        <h3>¿Qué es la moraya?</h3>
+        <p>Una papa blanca de la sierra. Se hiela de noche, se lava en agua que corre y se seca al sol, y así dura años. La servimos hervida, con queso fresco.</p>
+      </div>
+      <img class="nombre-foto" src="assets/img/fotos/moraya.webp" width="1300" height="761" alt="Sacos llenos de moraya blanca en un mercado" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="visita">
+    <div class="ancho visita-dentro">
+      <div class="horario" id="horario" data-seccion>
+        <h2>Horario</h2>
+        <p class="estado"><span data-estado>Todos los días, de 7:00 a 22:00</span></p>
+        <table>
+          <caption class="oculto">Servicios de cada día</caption>
+          <tbody>
+            <tr data-de="420" data-a="690"><th scope="row">Desayuno</th><td>7:00 a 11:30</td></tr>
+            <tr data-de="720" data-a="960"><th scope="row">Almuerzo</th><td>12:00 a 16:00</td></tr>
+            <tr data-de="960" data-a="1080"><th scope="row">Café y postres</th><td>16:00 a 18:00</td></tr>
+            <tr data-de="1080" data-a="1320"><th scope="row">Cena</th><td>18:00 a 22:00</td></tr>
+          </tbody>
+        </table>
+        <p>Abrimos todos los días. El último pedido es a las 21:30.</p>
+      </div>
+      <div class="ubicacion" id="ubicacion" data-seccion>
+        <h2>Ubicación</h2>
+        <address>Pasaje de la Moraya 8<br>Machu Picchu Pueblo, Cusco, Perú</address>
+        <ul class="llegar">
+          <li><strong>Desde la estación de tren</strong> Seis minutos a pie. Cruza el mercado y baja hacia el río.</li>
+          <li><strong>Desde el paradero de buses</strong> Cuatro minutos a pie, por la misma calle.</li>
+        </ul>
+      </div>
+      <img class="visita-foto" src="assets/img/fotos/pueblo.webp" width="1300" height="975" alt="Casas de colores y un puente verde junto a una ladera con plantas" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="preguntas" id="preguntas" data-seccion>
+    <div class="ancho preguntas-dentro">
+      <h2>Preguntas frecuentes</h2>
+      <div>
+        <details open><summary>¿Hace falta reservar?</summary><p>No. Si son seis o más, llama antes para juntar mesas.</p></details>
+        <details><summary>¿Qué pido si no como carne?</summary><p>La quinua, la sopa de la mañana, el locro y todos los postres. En la carta puedes tocar «Sin carne» para ver solo esos platos.</p></details>
+        <details><summary>¿La comida pica?</summary><p>Solo el rocoto pica en serio. El ají de Justa y el chupe pican poco. Lo demás no pica.</p></details>
+        <details><summary>¿Y si tengo una alergia?</summary><p>Dilo antes de pedir. Todo se cocina en el mismo espacio y no podemos asegurar que un plato esté libre de trazas.</p></details>
+        <details><summary>¿Cómo se paga?</summary><p>En soles, con efectivo o tarjeta.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto" data-seccion>
+    <div class="ancho contacto-dentro">
+      <h2>Llama o escribe</h2>
+      <p class="contacto-datos"><a href="tel:+51900000000">+51 900 000 000</a><a href="mailto:hola@moraya.example">hola@moraya.example</a></p>
+      <p>Contestamos todos los días, de 9:00 a 21:00.</p>
+    </div>
+  </section>
+</main>
+
+<dialog class="visor" id="visor" aria-labelledby="visor-nombre">
+  <img class="visor-foto" src="data:," width="880" height="660" alt="">
+  <div class="visor-texto">
+    <h2 id="visor-nombre" tabindex="-1"></h2>
+    <p class="precio visor-precio"></p>
+    <p class="visor-desc"></p>
+    <p class="visor-mas"></p>
+    <p class="visor-nota"></p>
+    <p class="visor-con">Va bien con <button type="button" data-visor="con"></button></p>
+    <div class="visor-pasa">
+      <button type="button" data-visor="-1">Anterior</button>
+      <button type="button" data-visor="1">Siguiente</button>
+    </div>
+  </div>
+  <button class="visor-cierra" type="button" data-visor="cierra">Cerrar</button>
+</dialog>
+
+<footer class="pie">
+  <div class="ancho pie-dentro">
+    <p><strong>Página de prueba.</strong> Puerta Moraya no existe. El nombre, las personas, los platos, los precios, la dirección, el teléfono y el correo son inventados. Las fotos son reales, pero no son de este restaurante.</p>
+    <details class="creditos">
+      <summary>Autores de las fotos</summary>
+      <p>Todas vienen de Wikimedia Commons con licencia libre. Están recortadas.</p>
+      <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Lomo_saltado,_a_Peruvian_dish.jpg" rel="noopener">Lomo saltado</a>, de AngieSP. CC BY 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Causa_a_la_Lime%C3%B1a_(48836160237).jpg" rel="noopener">Causa</a>, de F Delventhal. CC BY 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Quinoa_dinner_plate.jpg" rel="noopener">Quinua</a>, de F Delventhal. CC BY 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Quinoa_soup.jpg" rel="noopener">Sopa de quinua</a>, de ProjectManhattan. CC BY-SA 3.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Chupe_de_Camarones.jpg" rel="noopener">Chupe de camarones</a>, de Greg Ma. CC BY 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Gastronom%C3%ADa_Peruana_-_Platos_T%C3%ADpicos_18.jpg" rel="noopener">Trucha frita</a>, de Ciudades. CC BY-SA 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Rocoto_relleno.jpg" rel="noopener">Rocoto relleno</a>, de Idan Robbins. CC BY-SA 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Aji_de_Gallina_-_48836160152.jpg" rel="noopener">Ají de gallina</a>, de F Delventhal. CC BY 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:%22rocoto%22_relleno.jpg" rel="noopener">Tomate relleno</a>, de franzconde. CC BY 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Hiro_de_zapallo_en_Juliaca,_Peru.jpg" rel="noopener">Guiso de zapallo</a>, de H.dav.are. CC BY-SA 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Mazamorra_Morada_(purple_corn_pudding)_eaten_in_Cuzco,_Peru,_2002.jpg" rel="noopener">Mazamorra morada</a>, de Brian Snelson. CC BY 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Arroz_zambito_y_Arroz_con_leche_13062010.jpg" rel="noopener">Arroz zambito y arroz con leche</a>, de Dtarazona. CC BY-SA 3.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Chicha_Morada_2017.jpg" rel="noopener">Chicha morada</a>, de young shanahan. CC BY 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Anticuchos_-_Flickr_-_rvcolmenares.jpg" rel="noopener">Parrilla</a>, de Rosa Virginia Colmenares. CC BY-SA 2.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Kneading_bread_by_hand.jpg" rel="noopener">Manos que amasan</a>, de Anna.Massini. CC BY 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Venta_de_Chu%C3%B1o_Moraya.jpg" rel="noopener">Moraya en el mercado</a>, de Abel Apaza. CC BY-SA 4.0</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Aguas_Calientes_Streets_in_Machupicchu_pueblo_(1)_01.jpg" rel="noopener">Machu Picchu Pueblo</a>, de Pierre André Leclercq. CC BY-SA 4.0</li>
+      </ul>
+      <p>Tipografía Alegreya Sans, de Huerta Tipográfica, con licencia OFL.</p>
+    </details>
+  </div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
